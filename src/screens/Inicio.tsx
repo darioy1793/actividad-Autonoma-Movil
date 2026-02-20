@@ -2,7 +2,7 @@ import React from 'react'
 import { Image, Text, TouchableOpacity, View } from 'react-native'
 import { stylesGlobal } from '../theme/appTheme'
 import { useNavigation } from '@react-navigation/native'
-// MaterialIcons from 'react-native-vector-icons/MaterialIcons';
+
 
 
 
@@ -26,7 +26,6 @@ export const Inicio = () => {
     <View>
         <TouchableOpacity style={stylesGlobal.boton} onPress={()=> navigation.navigate('Pantalla1')}>
             <Text style={stylesGlobal.textButton}>Acceder</Text>
-            {/* <MaterialIcons name="arrow-circle-right" size={22} color="#a20a0a" /> */}
         </TouchableOpacity>
      </View>     
 

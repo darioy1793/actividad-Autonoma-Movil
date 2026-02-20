@@ -7,10 +7,10 @@ const Stack = createStackNavigator();
 
 export const StackNavigator=()=> {
   return (
-    <Stack.Navigator>
-      <Stack.Screen name="Home" component={Inicio} />
+    <Stack.Navigator screenOptions={{cardStyle:{borderStartColor:'#de1b1b'}}}> 
+      <Stack.Screen name="Home" options={{headerShown:false}} component={Inicio} />
       <Stack.Screen name="Pantalla1" component={Pantalla1} />
       
     </Stack.Navigator>
   )
-}
+} 
