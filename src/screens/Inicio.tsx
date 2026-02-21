@@ -1,13 +1,13 @@
 import React from 'react'
 import { Image, Text, TouchableOpacity, View } from 'react-native'
 import { stylesGlobal } from '../theme/appTheme'
-import { useNavigation } from '@react-navigation/native'
+import { CommonActions, useNavigation } from '@react-navigation/native'
 
 
 
 
 export const Inicio = () => {
-    const navigation = useNavigation<any>();
+    const navigation = useNavigation();
   return (
    <View style={stylesGlobal.contenedor}>
     <View>
@@ -24,7 +24,7 @@ export const Inicio = () => {
           <Text style={stylesGlobal.text}>Aplicaciones Móviles</Text>
         </View>
     <View>
-        <TouchableOpacity style={stylesGlobal.boton} onPress={()=> navigation.navigate('Pantalla1')}>
+        <TouchableOpacity style={stylesGlobal.boton} onPress={()=> {navigation.dispatch(CommonActions.navigate('Pantalla1'))}}>
             <Text style={stylesGlobal.textButton}>Acceder</Text>
         </TouchableOpacity>
      </View>     

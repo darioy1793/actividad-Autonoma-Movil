@@ -9,7 +9,7 @@ export const StackNavigator=()=> {
   return (
     <Stack.Navigator screenOptions={{cardStyle:{borderStartColor:'#de1b1b'}}}> 
       <Stack.Screen name="Home" options={{headerShown:false}} component={Inicio} />
-      <Stack.Screen name="Pantalla1" component={Pantalla1} />
+      <Stack.Screen name="Pantalla1"  options={{ title: 'Operaciones' }}  component={Pantalla1} />
       
     </Stack.Navigator>
   )

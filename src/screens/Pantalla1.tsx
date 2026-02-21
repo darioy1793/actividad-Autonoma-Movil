@@ -50,9 +50,9 @@ const handleDivide = ():void => {
 
   return (
     <View style={stylesGlobal.contenedor}>
-     <Title title='Operaciones'/>   
+      
      <Body>
-      <Text style={stylesGlobal.welcomeText}>Divisiones</Text>
+      <Text style={stylesGlobal.text}>Ingrese los números a dividir</Text>
       <View style={stylesGlobal.inputContainer}>
       <Input placeholder='numero 1' keyboardType='number-pad'
       handleChangeValue={handleChangeValue} name='num1'/>
